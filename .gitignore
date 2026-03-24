@@ -1,0 +1,8 @@
+# Arquivos grandes (imagens Docker e pacotes offline)
+*.tar
+*.tar.gz
+*.tar.bz2
+
+# Pacote offline bundle
+php56-base-offline-bundle.tar.gz
+offline-package/php56-base-app-image.tar

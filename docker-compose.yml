@@ -1,0 +1,11 @@
+services:
+  app:
+    image: php56-base-app:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: php56-base-app
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public:/var/www/html
